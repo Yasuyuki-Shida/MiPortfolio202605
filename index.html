@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="田中 悠のポートフォリオ。HTML・CSS・JavaScriptを使ったWebサイト制作ができる駆け出しフロントエンドエンジニアです。">
+  <title>田中 悠 | Frontend Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Noto+Sans+JP:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ========== HEADER ========== -->
+  <header class="header" id="header">
+    <nav class="nav container">
+      <a href="#hero" class="nav-logo">YU<span>.</span></a>
+
+      <input type="checkbox" id="nav-check" class="nav-check">
+      <label for="nav-check" class="nav-toggle" aria-label="メニューを開く">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <ul class="nav-menu">
+        <li><a href="#about"   class="nav-link">About</a></li>
+        <li><a href="#skills"  class="nav-link">Skills</a></li>
+        <li><a href="#works"   class="nav-link">Works</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ========== HERO ========== -->
+    <section class="hero" id="hero">
+      <div class="hero-bg" aria-hidden="true">
+        <div class="hero-blob hero-blob--1"></div>
+        <div class="hero-blob hero-blob--2"></div>
+        <div class="hero-blob hero-blob--3"></div>
+        <div class="hero-grid"></div>
+      </div>
+
+      <div class="container hero-content">
+        <p class="hero-greeting">Hi, I'm</p>
+        <h1 class="hero-name">田中 悠</h1>
+        <p class="hero-role">Frontend Developer</p>
+        <p class="hero-desc">
+          Webの世界をコードで彩る、駆け出しフロントエンドエンジニア。<br>
+          ユーザーに寄り添い、使いやすく美しいインターフェースを追求します。
+        </p>
+        <div class="hero-actions">
+          <a href="#works"   class="btn btn-primary">Works を見る</a>
+          <a href="#contact" class="btn btn-outline">Contact</a>
+        </div>
+      </div>
+
+      <a href="#about" class="hero-scroll" aria-label="下へスクロール">
+        <span class="hero-scroll__mouse">
+          <span class="hero-scroll__dot"></span>
+        </span>
+      </a>
+    </section>
+
+    <!-- ========== ABOUT ========== -->
+    <section class="about section" id="about">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">About</span>
+          <h2 class="section-title">私について</h2>
+        </div>
+
+        <div class="about-grid">
+          <!-- Photo placeholder -->
+          <div class="about-image-wrap">
+            <div class="about-image-placeholder">
+              <div class="placeholder-avatar">
+                <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <circle cx="40" cy="30" r="18" fill="#c7d2fe"/>
+                  <ellipse cx="40" cy="75" rx="28" ry="20" fill="#c7d2fe"/>
+                </svg>
+              </div>
+              <span class="placeholder-label">Photo</span>
+            </div>
+            <div class="about-badge">
+              <span class="about-badge__num">1</span>
+              <span class="about-badge__text">年の学習歴</span>
+            </div>
+          </div>
+
+          <!-- Bio -->
+          <div class="about-content">
+            <h3 class="about-heading">はじめまして、田中 悠です。</h3>
+            <p class="about-text">
+              フロントエンドエンジニアを目指して独学で学習しています。
+              HTML・CSS・JavaScriptの基礎を習得し、
+              レスポンシブなWebサイト制作ができます。
+            </p>
+            <p class="about-text">
+              「見た目が綺麗なだけでなく、使いやすいUI」を作ることを大切にしており、
+              ユーザー目線のWeb制作に取り組んでいます。
+              現在はReact・TypeScriptの学習も進め、より幅広い開発に対応できるよう努力中です。
+            </p>
+
+            <dl class="about-details">
+              <div class="about-row">
+                <dt>名前</dt>
+                <dd>田中 悠（Tanaka Yu）</dd>
+              </div>
+              <div class="about-row">
+                <dt>居住地</dt>
+                <dd>東京都</dd>
+              </div>
+              <div class="about-row">
+                <dt>学習歴</dt>
+                <dd>約1年（独学）</dd>
+              </div>
+              <div class="about-row">
+                <dt>得意</dt>
+                <dd>レスポンシブデザイン・UI実装</dd>
+              </div>
+              <div class="about-row">
+                <dt>メール</dt>
+                <dd><a href="mailto:contact@example.com">contact@example.com</a></dd>
+              </div>
+            </dl>
+
+            <a href="#" class="btn btn-primary">履歴書をダウンロード</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== SKILLS ========== -->
+    <section class="skills section section--dark" id="skills">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">Skills</span>
+          <h2 class="section-title">スキル</h2>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Frontend bars -->
+          <div class="skill-card">
+            <h3 class="skill-card__heading">
+              <span aria-hidden="true">🖥️</span> フロントエンド
+            </h3>
+            <div class="skill-bars">
+              <div class="skill-bar-item">
+                <div class="skill-bar-meta">
+                  <span class="skill-bar-name">HTML5</span>
+                  <span class="skill-bar-pct">80%</span>
+                </div>
+                <div class="skill-bar-track">
+                  <div class="skill-bar-fill" style="--w:80%"></div>
+                </div>
+              </div>
+              <div class="skill-bar-item">
+                <div class="skill-bar-meta">
+                  <span class="skill-bar-name">CSS3 / Sass</span>
+                  <span class="skill-bar-pct">75%</span>
+                </div>
+                <div class="skill-bar-track">
+                  <div class="skill-bar-fill" style="--w:75%"></div>
+                </div>
+              </div>
+              <div class="skill-bar-item">
+                <div class="skill-bar-meta">
+                  <span class="skill-bar-name">JavaScript</span>
+                  <span class="skill-bar-pct">55%</span>
+                </div>
+                <div class="skill-bar-track">
+                  <div class="skill-bar-fill" style="--w:55%"></div>
+                </div>
+              </div>
+              <div class="skill-bar-item">
+                <div class="skill-bar-meta">
+                  <span class="skill-bar-name">レスポンシブデザイン</span>
+                  <span class="skill-bar-pct">70%</span>
+                </div>
+                <div class="skill-bar-track">
+                  <div class="skill-bar-fill" style="--w:70%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tools & Learning -->
+          <div class="skill-card">
+            <h3 class="skill-card__heading">
+              <span aria-hidden="true">🛠️</span> ツール・環境
+            </h3>
+            <div class="skill-tags">
+              <span class="skill-tag">Git</span>
+              <span class="skill-tag">GitHub</span>
+              <span class="skill-tag">VS Code</span>
+              <span class="skill-tag">Figma</span>
+              <span class="skill-tag">Chrome DevTools</span>
+              <span class="skill-tag">npm</span>
+            </div>
+
+            <h3 class="skill-card__heading skill-card__heading--sub">
+              <span aria-hidden="true">📚</span> 学習中
+            </h3>
+            <div class="skill-tags">
+              <span class="skill-tag skill-tag--learning">React</span>
+              <span class="skill-tag skill-tag--learning">TypeScript</span>
+              <span class="skill-tag skill-tag--learning">Node.js</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== WORKS ========== -->
+    <section class="works section" id="works">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">Works</span>
+          <h2 class="section-title">制作実績</h2>
+          <p class="section-desc">これまでに制作したWebサイト・アプリケーションです。</p>
+        </div>
+
+        <div class="works-grid">
+
+          <!-- Card 1 -->
+          <article class="work-card">
+            <div class="work-card__thumb work-card__thumb--blue">
+              <div class="work-card__overlay">
+                <div class="work-card__actions">
+                  <a href="#" class="work-btn">GitHub</a>
+                  <a href="#" class="work-btn">Demo</a>
+                </div>
+              </div>
+              <div class="work-card__mock" aria-hidden="true">
+                <div class="mock-topbar"></div>
+                <div class="mock-body">
+                  <div class="mock-circle"></div>
+                  <div class="mock-lines">
+                    <div class="mock-line mock-line--lg"></div>
+                    <div class="mock-line mock-line--md"></div>
+                    <div class="mock-line mock-line--sm"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="work-card__body">
+              <div class="work-tags">
+                <span class="work-tag">HTML</span>
+                <span class="work-tag">CSS</span>
+                <span class="work-tag">JavaScript</span>
+              </div>
+              <h3 class="work-card__title">天気ダッシュボード</h3>
+              <p class="work-card__desc">
+                現在地の天気と週間予報を表示するダッシュボード。
+                Fetch API を使って外部 API からデータを取得し、
+                動的に表示する機能を実装しました。
+              </p>
+            </div>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="work-card">
+            <div class="work-card__thumb work-card__thumb--green">
+              <div class="work-card__overlay">
+                <div class="work-card__actions">
+                  <a href="#" class="work-btn">GitHub</a>
+                  <a href="#" class="work-btn">Demo</a>
+                </div>
+              </div>
+              <div class="work-card__mock" aria-hidden="true">
+                <div class="mock-topbar"></div>
+                <div class="mock-body mock-body--grid">
+                  <div class="mock-card"></div>
+                  <div class="mock-card"></div>
+                  <div class="mock-card"></div>
+                  <div class="mock-card"></div>
+                </div>
+              </div>
+            </div>
+            <div class="work-card__body">
+              <div class="work-tags">
+                <span class="work-tag">HTML</span>
+                <span class="work-tag">CSS</span>
+                <span class="work-tag">Grid</span>
+                <span class="work-tag">Flexbox</span>
+              </div>
+              <h3 class="work-card__title">レシピコレクションサイト</h3>
+              <p class="work-card__desc">
+                CSS Grid と Flexbox を活用したレシピ紹介サイト。
+                モバイルファーストで設計し、さまざまな画面サイズに対応した
+                レスポンシブデザインを実現しました。
+              </p>
+            </div>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="work-card">
+            <div class="work-card__thumb work-card__thumb--purple">
+              <div class="work-card__overlay">
+                <div class="work-card__actions">
+                  <a href="#" class="work-btn">GitHub</a>
+                  <a href="#" class="work-btn">Demo</a>
+                </div>
+              </div>
+              <div class="work-card__mock" aria-hidden="true">
+                <div class="mock-topbar"></div>
+                <div class="mock-body mock-body--list">
+                  <div class="mock-list-item mock-list-item--done"></div>
+                  <div class="mock-list-item"></div>
+                  <div class="mock-list-item"></div>
+                  <div class="mock-list-item mock-list-item--done"></div>
+                </div>
+              </div>
+            </div>
+            <div class="work-card__body">
+              <div class="work-tags">
+                <span class="work-tag">HTML</span>
+                <span class="work-tag">CSS</span>
+                <span class="work-tag">JavaScript</span>
+              </div>
+              <h3 class="work-card__title">ToDoリストアプリ</h3>
+              <p class="work-card__desc">
+                タスクの追加・削除・完了管理ができるアプリ。
+                LocalStorage を使ってデータを永続化し、
+                ページリロード後も記録が残る仕組みを実装しました。
+              </p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CONTACT ========== -->
+    <section class="contact section section--dark" id="contact">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">Contact</span>
+          <h2 class="section-title">お問い合わせ</h2>
+          <p class="section-desc section-desc--light">
+            お気軽にご連絡ください。お仕事のご依頼・ご相談をお待ちしています。
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Info -->
+          <div class="contact-info">
+            <div class="contact-item">
+              <div class="contact-item__icon" aria-hidden="true">📧</div>
+              <div>
+                <p class="contact-item__label">Email</p>
+                <a href="mailto:contact@example.com" class="contact-item__value">contact@example.com</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-item__icon" aria-hidden="true">📍</div>
+              <div>
+                <p class="contact-item__label">Location</p>
+                <p class="contact-item__value">東京都</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-item__icon" aria-hidden="true">💼</div>
+              <div>
+                <p class="contact-item__label">GitHub</p>
+                <p class="contact-item__value">github.example.com/tanaka-yu</p>
+              </div>
+            </div>
+            <div class="contact-available">
+              <span class="available-dot"></span>
+              現在、お仕事のご依頼を受け付けています
+            </div>
+          </div>
+
+          <!-- Form -->
+          <form class="contact-form" action="#" method="post">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name" class="form-label">お名前 <span class="form-req">*</span></label>
+                <input type="text" id="name" name="name" class="form-input" placeholder="山田 太郎" required>
+              </div>
+              <div class="form-group">
+                <label for="email" class="form-label">メールアドレス <span class="form-req">*</span></label>
+                <input type="email" id="email" name="email" class="form-input" placeholder="your@example.com" required>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="subject" class="form-label">件名</label>
+              <input type="text" id="subject" name="subject" class="form-input" placeholder="お仕事のご相談">
+            </div>
+            <div class="form-group">
+              <label for="message" class="form-label">メッセージ <span class="form-req">*</span></label>
+              <textarea id="message" name="message" class="form-input form-textarea"
+                        rows="5" placeholder="ご用件をご記入ください..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">送信する →</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <a href="#hero" class="footer-logo">YU<span>.</span></a>
+        <nav class="footer-nav" aria-label="フッターナビ">
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#works">Works</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+      <p class="footer-copy">&copy; 2026 田中 悠. All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
